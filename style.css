@@ -1,0 +1,253 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    color: #402334;
+    background-color: #fffafb;
+    transition: background-color 0.3s;
+}
+
+/* TOPO */
+.topo {
+    background-color: #ff8dbb;
+    padding: 20px;
+}
+
+.topo h1 {
+    color: white;
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-shadow: 2px 3px 0 #df2871;
+    margin: 0;
+}
+
+/* BANNER */
+.banner {
+    min-height: 470px;
+    display: flex;
+    align-items: center;
+    padding: 50px 8%;
+    color: white;
+
+    background:
+        linear-gradient(90deg, rgba(50, 10, 32, 0.85), rgba(50, 10, 32, 0.2)),
+        url("https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=1800&q=85");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.banner-conteudo {
+    max-width: 600px;
+}
+
+.banner h2 {
+    font-size: clamp(38px, 5vw, 68px);
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.banner h2 span {
+    color: #ff9fc6;
+}
+
+.banner p {
+    line-height: 1.8;
+}
+
+.etiqueta {
+    color: #df2871;
+    font-weight: 800;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+/* BOTÕES */
+.botao-rosa {
+    display: inline-block;
+    background-color: #ff4f91;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 23px;
+    margin-top: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao-rosa:hover {
+    background-color: #df2871;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* QUEM SOMOS E LOJA */
+.historia,
+.loja {
+    background-color: #fff0f6;
+    border-radius: 25px;
+}
+
+.historia h2,
+.loja h2,
+.personalizar h2 {
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.historia p,
+.loja p {
+    line-height: 1.8;
+}
+
+.imagem-historia,
+.imagem-loja {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.aviso {
+    font-size: 12px;
+    color: #806273;
+}
+
+/* TÍTULO DO CARDÁPIO */
+.titulo {
+    font-size: clamp(30px, 4vw, 46px);
+    font-weight: 800;
+}
+
+/* PRODUTOS */
+.produto {
+    height: 100%;
+    background-color: white;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(105, 35, 70, 0.12);
+    transition: 0.3s;
+}
+
+.produto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(105, 35, 70, 0.18);
+}
+
+.produto img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.produto-texto {
+    padding: 22px;
+}
+
+.produto h3 {
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.produto p {
+    min-height: 48px;
+    color: #806273;
+}
+
+.produto h4 {
+    color: #df2871;
+    font-weight: 800;
+}
+
+/* DETALHES */
+.detalhes {
+    background-color: #ffe0ed;
+    padding: 30px;
+    border-radius: 22px;
+    text-align: center;
+}
+
+.detalhes h2 {
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+#resultado {
+    line-height: 1.8;
+}
+
+/* TEMAS */
+.tema {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 18px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tema:hover {
+    transform: scale(1.04);
+}
+
+.tema-pink {
+    background-color: #ffc1db;
+}
+
+.tema-yellow {
+    background-color: #ffe68b;
+}
+
+.tema-green {
+    background-color: #c8efce;
+}
+
+.tema-blue {
+    background-color: #bceaff;
+}
+
+/* RODAPÉ */
+.rodape {
+    background-color: #ff8dbb;
+    color: white;
+    padding: 35px 15px;
+}
+
+.rodape h2 {
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.rodape p {
+    margin-bottom: 8px;
+}
+
+/* CELULAR */
+@media (max-width: 767px) {
+    .topo h1 {
+        font-size: 32px;
+    }
+
+    .banner {
+        min-height: 400px;
+        padding: 35px 7%;
+        background-position: 60% center;
+    }
+
+    .imagem-historia,
+    .imagem-loja {
+        height: 240px;
+    }
+
+    .produto img {
+        height: 220px;
+    }
+}
